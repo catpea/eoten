@@ -2,7 +2,7 @@
   "type": "module",
   "name": "eoten",
   "description": "A powerful JavaScript Proxy-based utility for building fluent, chainable APIs with method recording, options support, and advanced chain manipulation features.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "main": "index.js",
   "scripts": {
     "save": "git add .; git commit -m 'Updated Release'; npm version patch; npm publish; git push --follow-tags;",
@@ -15,7 +15,6 @@
   ],
   "author": "catpea (https://github.com/catpea)",
   "license": "MIT",
-
   "repository": {
     "type": "git",
     "url": "git+https://github.com/catpea/eoten.git"
@@ -28,5 +27,4 @@
     "type": "github",
     "url": "https://github.com/sponsors/catpea"
   }
-
 }
