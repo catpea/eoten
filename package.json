@@ -14,5 +14,19 @@
     "fp"
   ],
   "author": "catpea (https://github.com/catpea)",
-  "license": "MIT"
+  "license": "MIT",
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/catpea/eoten.git"
+  },
+  "bugs": {
+    "url": "https://github.com/catpea/eoten/issues"
+  },
+  "homepage": "https://catpea.github.io/eoten",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/catpea"
+  }
+
 }
